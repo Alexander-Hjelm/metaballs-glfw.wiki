@@ -22,4 +22,12 @@ Welcome to the metaballs-glfw wiki!
 
 # References
 
+## Hello Triangle
+- [Hello Triangle](https://learnopengl.com/Getting-started/Hello-Triangle)
+- ["Hello Triangle" OpenGL 4 Up and Running](http://antongerdelan.net/opengl/hellotriangle.html)
+
+## Marching Cubes
 - [Marching Cubes Animation | Algorithms Visualized](https://www.youtube.com/watch?v=B_xk71YopsA)
+
+## Metaballs rendering
+- [Metaballs (also known as: Blobs)](http://www.geisswerks.com/ryan/BLOBS/blobs.html)
