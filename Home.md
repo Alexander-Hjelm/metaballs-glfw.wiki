@@ -28,6 +28,7 @@ Welcome to the metaballs-glfw wiki!
 
 ## Marching Cubes
 - [Marching Cubes Animation | Algorithms Visualized](https://www.youtube.com/watch?v=B_xk71YopsA)
+- [OpenGL Geometry Shader Marching Cubes](http://www.icare3d.org/codes-and-projects/codes/opengl_geometry_shader_marching_cubes.html)
 
 ## Metaballs rendering
 - [Metaballs (also known as: Blobs)](http://www.geisswerks.com/ryan/BLOBS/blobs.html)
