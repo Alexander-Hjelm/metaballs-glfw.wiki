@@ -19,3 +19,7 @@ Welcome to the metaballs-glfw wiki!
 3. Sphere-sphere collision
 4. Sphere-cube collision
 5. Build environment using cubes
+
+# References
+
+- [Marching Cubes Animation | Algorithms Visualized](https://www.youtube.com/watch?v=B_xk71YopsA)
