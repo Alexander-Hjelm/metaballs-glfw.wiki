@@ -15,6 +15,7 @@ Welcome to the metaballs-glfw wiki!
 ## Physics
 
 1. Collision compute shader or external physics library
-2. Sphere-sphere collision
-3. Sphere-cube collision
-4. Build environment using cubes
+2. Gravity
+3. Sphere-sphere collision
+4. Sphere-cube collision
+5. Build environment using cubes
