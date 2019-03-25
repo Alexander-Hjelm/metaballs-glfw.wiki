@@ -26,6 +26,9 @@ Welcome to the metaballs-glfw wiki!
 - [Hello Triangle](https://learnopengl.com/Getting-started/Hello-Triangle)
 - ["Hello Triangle" OpenGL 4 Up and Running](http://antongerdelan.net/opengl/hellotriangle.html)
 
+## Primitive Rendering
+- [Tutorial 3 : Matrices](https://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/)
+
 ## Marching Cubes
 - [Marching Cubes Animation | Algorithms Visualized](https://www.youtube.com/watch?v=B_xk71YopsA)
 - [OpenGL Geometry Shader Marching Cubes](http://www.icare3d.org/codes-and-projects/codes/opengl_geometry_shader_marching_cubes.html)
