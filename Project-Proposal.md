@@ -28,7 +28,7 @@ To achieve the same results as in the FleX demo, we would like to complete the f
 6. We will model the environment using cubes, which means that sphere-cube collision must be implemented.
 7. We will include a controllable primitive shape in the scene that can be used by the user to manipulate the fluid.
 
-Additionally, if there is time we would like to implement a basic model for particle adhesiveness, meaning the particles may stick to the scene surfaces and/or other particles.
+Additionally, if there is time we would like to implement a basic model for particle adhesiveness, meaning the particles may stick to the scene surfaces and/or other particles (surface adhesion). We would also like to model the viscosity of the fluid and expose this as a settable parameter.
 
 # References
 
