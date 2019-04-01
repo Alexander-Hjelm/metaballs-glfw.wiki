@@ -4,12 +4,15 @@
 
 Using low-level graphics programming, we aim to program and render a dynamic fluid using the metaballs technique, where the fluid particles will collide with each other and the environment. The final result will look like the Nvidia FleX fluid demo. A reference video can be found here: https://www.youtube.com/watch?v=2gp7-ejkwBQ. While the FleX engine can simulate 500'000 particles in real time, we will restrict ourselves to making a realtime simulation with the order of 1000 particles.
 
+## Tools
+
+We will use GLFW and GLSL for creating the simulation. *GLFW* is a utility library for working with OpenGL, and we will use it to manage the OpenGL context, make GPU drawcalls.
+
+(also Bullet?)
+
 ## Feasibility study
 
 
-### Tools:
-
-GLFW and GLSL
 
 ### What has been done
 
