@@ -6,15 +6,13 @@ Using low-level graphics programming, we aim to program and render a dynamic flu
 
 ## Tools
 
-We will use GLFW and GLSL for creating the simulation. *GLFW* is a utility library for working with OpenGL, and we will use it to manage the OpenGL context, make GPU drawcalls.
+We will use **GLFW** and **GLSL** for creating the simulation. **GLFW** is a utility library for working with OpenGL, and we will use it as an interface between the high-level program logic and the low-level rendering. Mainly we will use GLFW to manage the OpenGL context and make GPU drawcalls. **GLSL** is the OpenGL shading language that gives developers control over the rendering pipeline. We will use GLSL to write our shader programs.
 
 (also Bullet?)
 
-## Feasibility study
+## Initial feasibility study
 
-
-
-### What has been done
+So far, we have began development as part of examining how feasible our project idea is. 
 
 1. Render a simple triangle with glfw's built-in library for pixel rasterization
 2. Set up the View-Model-Projection matrix
