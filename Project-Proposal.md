@@ -12,15 +12,9 @@ We will use **GLFW** and **GLSL** for creating the simulation. **GLFW** is a uti
 
 ## Initial feasibility study
 
-So far, we have began development as part of examining how feasible our project idea is. 
+So far, we have begun development as part of examining how feasible our project idea is. In order to render simple primitives, we have created a program that renders triangles with glfw's built-in library for pixel rasterization. It also sets up the View-Model-Projection matrix and renders a primitive cube in perspective 3D, using a triangle buffer.
 
-1. Render a simple triangle with glfw's built-in library for pixel rasterization
-2. Set up the View-Model-Projection matrix
-3. Render a primitive cube in perspective 3D, using a combination of triangles
-4. Make a voxel shader that renders a cube field from a defined isosurface (use a spherical surface model for now)
-5. Mathematical definition of the potential field of multiple metaballs
-6. A test implementation of the marching cubes algorithm to construct the fluid mesh
-7. Render multiple metaballs with interacting potential fields
+Using this base program, we have built a voxel shader that renders a cube field from a defined isosurface (we began using a spherical surface model for simplicity). After we derived the mathematical definition of the potential field of multiple metaballs, we made a test implementation of the marching cubes algorithm to construct the fluid mesh. Using these components, we have successfully rendered multiple metaballs with interacting potential fields.
 
 # Project
 
