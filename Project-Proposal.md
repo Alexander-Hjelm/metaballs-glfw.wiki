@@ -45,3 +45,9 @@ Additionally, if there is time we would like to implement a basic model for part
 
 ## Metaballs rendering
 - [Metaballs (also known as: Blobs)](http://www.geisswerks.com/ryan/BLOBS/blobs.html)
+
+## Phong illumination model
+- [Per Fragment Lighting](https://www.opengl.org/sdk/docs/tutorials/ClockworkCoders/lighting.php)
+
+## Bullet physics library
+ - [Picking with a Physics Library](https://www.opengl-tutorial.org/miscellaneous/clicking-on-objects/picking-with-a-physics-library/)
