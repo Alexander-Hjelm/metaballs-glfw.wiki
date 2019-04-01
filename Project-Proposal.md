@@ -12,26 +12,23 @@ We will use **GLFW** and **GLSL** for creating the simulation. **GLFW** is a uti
 
 ## Initial feasibility study
 
-So far, we have begun development as part of examining how feasible our project idea is. In order to render simple primitives, we have created a program that renders triangles with glfw's built-in library for pixel rasterization. It also sets up the View-Model-Projection matrix and renders a primitive cube in perspective 3D, using a triangle buffer.
+So far, we have begun development to examine how feasible our project idea is. In order to render simple primitives, we have created a program that renders triangles with glfw's built-in library for pixel rasterization. It also sets up the View-Model-Projection matrix and renders a primitive cube in perspective 3D, using a triangle buffer.
 
 Using this base program, we have built a voxel shader that renders a cube field from a defined isosurface (we began using a spherical surface model for simplicity). After we derived the mathematical definition of the potential field of multiple metaballs, we made a test implementation of the marching cubes algorithm to construct the fluid mesh. Using these components, we have successfully rendered multiple metaballs with interacting potential fields.
 
-# Project
+## Remaining steps
 
-## What to do
+To achieve the same results as in the FleX demo, we would like to complete the following steps:
 
-1. Optimize the marching cubes implementation to support the order of 1000 metaballs in one realtime scene
-2. Animate the particles (use random motion to begin with)
-3. Implement a basic Phong illumination model
-4. Integrate an existing physics library for collision (Bullet?), where the particles are treated as spheres.
-5. Model the environment using cubes.
-6. Sphere-sphere collision
-7. Sphere-cube collision
-8. Gravity
+1. We must optimize the marching cubes implementation to support the order of 1000 metaballs in one real-time scene. The existing marching cubes implementation is very much hard-coded and not necessarily optimized that many particles.
+2. We should begin with animating the individual particles (using random motion to begin with).
+3. We will implement a basic Phong illumination model on the fluid mesh.
+4. We will integrate an existing physics library for collision detection and responding (Bullet?), where the particles are treated as sphere colliders.
+5. We will implement a simple gravity model that affects all particles universally.
+6. We will model the environment using cubes, which means that sphere-cube collision must be implemented.
+7. We will include a controllable primitive shape in the scene that can be used by the user to manipulate the fluid.
 
-If there is time:
-
-Adhesiveness of the particles (stickyness to the surfaces and/or other particles)
+Additionally, if there is time we would like to implement a basic model for particle adhesiveness, meaning the particles may stick to the scene surfaces and/or other particles.
 
 # References
 
