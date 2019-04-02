@@ -10,9 +10,7 @@ For this project we are looking to obtain an A in the course. We would like to c
 
 ## Tools
 
-We will use **GLFW** and **GLSL** for creating the simulation. **GLFW** is a utility library for working with OpenGL, and we will use it as an interface between the high-level program logic and the low-level rendering. Mainly we will use GLFW to manage the OpenGL context and make GPU drawcalls. **GLSL** is the OpenGL shading language that gives developers control over the rendering pipeline. We will use GLSL to write our shader programs.
-
-(also Bullet?)
+We will use **GLFW**, **GLSL** and the **Bullet** physics library for creating the simulation. **GLFW** is a utility library for working with OpenGL, and we will use it as an interface between the high-level program logic and the low-level rendering. Mainly we will use GLFW to manage the OpenGL context and make GPU drawcalls. **GLSL** is the OpenGL shading language that gives developers control over the rendering pipeline. We will use GLSL to write our shader programs. **Bullet** is a free and open source physics library, and we will use it for rigid body dynamics and collision detection between primmitive 3D shapes.
 
 ## Initial feasibility study
 
@@ -31,7 +29,7 @@ To achieve the same results as in the FleX demo, we would like to complete the f
 1. We must optimize the marching cubes implementation to support the order of 1000 metaballs in one real-time scene. The existing marching cubes implementation is very much hard-coded and not necessarily optimized that many particles.
 2. We should begin with animating the individual particles (using random motion to begin with).
 3. We will implement a basic Phong illumination model on the fluid mesh.
-4. We will integrate an existing physics library for collision detection and responding (Bullet?), where the particles are treated as sphere colliders.
+4. We will integrate Bullet, an existing physics library, for collision detection and responding, where the particles are treated as sphere colliders.
 5. We will implement a simple gravity model that affects all particles universally.
 6. We will model the environment using cubes, which means that sphere-cube collision must be implemented.
 7. We will include a controllable primitive shape in the scene that can be used by the user to manipulate the fluid.
