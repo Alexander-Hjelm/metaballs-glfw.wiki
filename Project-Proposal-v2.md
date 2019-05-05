@@ -20,7 +20,7 @@ Using this base program, we have built a voxel shader that renders a cube field 
 
 Here is a screenshot of what the current program looks like with only two metaballs whose fields are partially overlapping:
 
-![alt text](https://media.discordapp.net/attachments/535833854548770829/561273209048137759/Screen_Shot_2019-03-29_at_20.31.05.png "Logo Title Text 1")
+![alt text](https://cdn.discordapp.com/attachments/535833854548770829/574229334865215498/May-04-2019_15-41-03.gif "Logo Title Text 1")
 
 ## Completed work
 
