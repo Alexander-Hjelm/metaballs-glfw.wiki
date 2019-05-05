@@ -2,7 +2,7 @@
 
 ## Objective
 
-Using low-level graphics programming, we aim to program and render a dynamic fluid using the metaballs technique, where the fluid particles will collide with each other and the environment. A reference video can be found here: https://www.youtube.com/watch?v=1HqCZgMjCuE. We will restrict ourselves to making a realtime simulation with the order of 50-100 particles.
+Using low-level graphics programming, we aim to program and render a dynamic fluid using the metaballs technique, where the fluid particles use a basic physics model to collide with each other and the environment. A reference video can be found here: https://www.youtube.com/watch?v=1HqCZgMjCuE. We will restrict ourselves to making a realtime simulation with the order of 50-100 particles.
 
 ## Grading goal
 
@@ -27,7 +27,7 @@ Here is a screenshot of what the initial program looked like with only two metab
 
 We have optimized our previously hard-coded metaball potential field model. We are currently sending the ball positions to the GPU as a texture, which has proven much faster than sending each ball position as a uniform vector. The latter is also much more scalable for an increasing number of practices.
 
-We have animated the individual particles using a basic physics model with universal gravity and inter-particle forces. Each ball is initialized with a random velocity, which is adjusted by external forces as the simulation goes along.
+We have animated the individual particles using a basic physics model with universal gravity and inter-particle forces to simulate particle collision. Each ball is initialized with a random velocity, which is adjusted by external forces as the simulation goes along.
 
 We have implemented a basic Phong illumination model on the fluid mesh.
 
