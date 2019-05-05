@@ -40,11 +40,7 @@ Here is an animated screen capture of what the current program looks like with 5
 
 ## Remaining steps
 
-Fine tuning the physics model. (Model bounciness with elasticity coefficient, and apply bounces to all surfaces of the cube rendering domain.
-Animaate the camera to show the simulation from all angles.
-We will include a controllable primitive shape in the scene that can be used by the user to manipulate the fluid.
-
-Additionally, if there is time we would like to implement a basic model for particle adhesiveness, meaning the particles may stick to the scene surfaces and/or other particles (surface adhesion). We would also like to model the viscosity of the fluid and expose this as a settable parameter.
+We will fine tune the physics model, primarily by modelling the balls' bounciness against the surfaces of the simulation space. In doing this, we will expose an elasticity coefficient, and apply bounces to all surfaces of the cube rendering domain. Futhermore, we will animate the camera to show the simulation from all angles, and we will include a controllable primitive shape in the scene that can be used by the user to manipulate the fluid.
 
 # References
 
